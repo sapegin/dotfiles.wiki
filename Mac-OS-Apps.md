@@ -1,19 +1,18 @@
- 
 # Development
 
-* Sublime Text 2
+* [Sublime Text 2](http://www.sublimetext.com/2)
 
-* PHPStorm
+* [PHPStorm](https://www.jetbrains.com/phpstorm/download/)
 
 * [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12)
 
-* GitHub
+* [GitHub](http://mac.github.com/)
 
 * [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12)
 
 * [iA Writer](https://itunes.apple.com/ru/app/ia-writer/id439623248?mt=12)
 
-* Marked
+* [Marked](https://itunes.apple.com/ru/app/marked/id448925439?mt=12)
 
 * [Dash](https://itunes.apple.com/ru/app/dash-docs-snippets/id458034879?mt=12)
 
@@ -25,7 +24,7 @@
 
 * [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12)
 
-* Dropbox
+* [Dropbox](https://www.dropbox.com/install)
 
 * [Evernote](https://itunes.apple.com/ru/app/evernote/id406056744?mt=12)
 
@@ -33,18 +32,16 @@
 
 # Network
 
-* Chrome
+* [Chrome](https://www.google.com/intl/en/chrome/browser/)
 
-* Firefox
+* [Firefox](http://www.mozilla.org/en-US/firefox/new/)
 
-* Opera
+* [Opera](http://www.opera.com/download/)
 
-* Cyberduck
+* [Cyberduck](http://cyberduck.ch/)
 
-* Adium
+* [Adium](http://adium.im/)
 
-* Skype
+* [Skype](http://www.skype.com/intl/en/get-skype/on-your-computer/macosx/downloading/)
 
-* ExpanDrive
-
-* ievms
+* [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms)
