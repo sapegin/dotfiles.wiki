@@ -16,7 +16,7 @@
 
 * [Dash](https://itunes.apple.com/ru/app/dash-docs-snippets/id458034879?mt=12)
 
-# Productivity
+## Productivity
 
 * [Alfred](https://itunes.apple.com/ru/app/alfred/id405843582?mt=12)
 
@@ -30,7 +30,7 @@
 
 * [Walletx](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12)
 
-# Network
+## Network
 
 * [Chrome](https://www.google.com/intl/en/chrome/browser/)
 
