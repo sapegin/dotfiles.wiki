@@ -36,6 +36,10 @@
 
 * [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/)
 
+## Photography
+
+* [Xee](http://wakaba.c3.cx/s/apps/xee)
+
 ## Network
 
 * [Chrome](https://www.google.com/intl/en/chrome/browser/)
@@ -49,3 +53,7 @@
 * [Adium](http://adium.im/)
 
 * [Skype](http://www.skype.com/intl/en/get-skype/on-your-computer/macosx/downloading/)
+
+## Quick Look Plugins
+
+* [qlImageSize](https://github.com/Nyx0uf/qlImageSize)
