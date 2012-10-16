@@ -5,31 +5,31 @@
 
 * PHPStorm
 
-* Dash
-
-* DTerm
+* [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12)
 
 * GitHub
 
-* Hues
+* [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12)
 
-* iA Writer
+* [iA Writer](https://itunes.apple.com/ru/app/ia-writer/id439623248?mt=12)
 
 * Marked
 
+* [Dash](https://itunes.apple.com/ru/app/dash-docs-snippets/id458034879?mt=12)
+
 # Productivity
 
-* Alfred
+* [Alfred](https://itunes.apple.com/ru/app/alfred/id405843582?mt=12)
 
-* Cloudapp
+* [Cloud](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12)
 
-* Monosnap
+* [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12)
 
 * Dropbox
 
-* Evernote
+* [Evernote](https://itunes.apple.com/ru/app/evernote/id406056744?mt=12)
 
-* Walletx
+* [Walletx](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12)
 
 # Network
 
