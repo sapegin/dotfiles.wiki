@@ -24,6 +24,8 @@
 
 * [Cloud](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12)
 
+* [Spectacle](https://itunes.apple.com/ru/app/spectacle/id487069743?mt=12)
+
 * [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12)
 
 * [Dropbox](https://www.dropbox.com/install)
@@ -31,6 +33,8 @@
 * [Evernote](https://itunes.apple.com/ru/app/evernote/id406056744?mt=12)
 
 * [Walletx](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12)
+
+* [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/)
 
 ## Network
 
