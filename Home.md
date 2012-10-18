@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+[Mac OS Apps](https://github.com/sapegin/dotfiles/wiki/Mac-OS-Apps)
