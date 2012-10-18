@@ -66,3 +66,9 @@
 ## Quick Look Plugins
 
 * [qlImageSize](https://github.com/Nyx0uf/qlImageSize)
+
+## Misc
+
+* [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) (use light variant in all code editors)
+
+* [Solarized](http://ethanschoonover.com/solarized) (use dark variant in terminal)
