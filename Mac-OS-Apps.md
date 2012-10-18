@@ -2,6 +2,15 @@
 
 * [Sublime Text 2](http://www.sublimetext.com/2)
 
+  * [Package Control](http://wbond.net/sublime_packages/package_control)
+  * [Soda Theme](https://github.com/buymeasoda/soda-theme) (Light)
+  * [Emmet](https://github.com/sergeche/emmet-sublime) (ex-Zen Coding)
+  * [Hayaku Bundle](https://github.com/hayaku/hayaku)
+  * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
+  * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value)
+  * [Stylus](https://github.com/billymoon/Stylus)
+  * [AdvancedNewFile](https://github.com/xobb1t/Sublime-AdvancedNewFile)
+
 * [PHPStorm](https://www.jetbrains.com/phpstorm/download/)
 
 * [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12)
