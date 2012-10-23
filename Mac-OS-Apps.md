@@ -9,7 +9,6 @@
   * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
   * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value)
   * [Stylus](https://github.com/billymoon/Stylus)
-  * [AdvancedNewFile](https://github.com/xobb1t/Sublime-AdvancedNewFile)
 
 * [PHPStorm](https://www.jetbrains.com/phpstorm/download/)
 
