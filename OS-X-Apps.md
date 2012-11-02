@@ -42,6 +42,8 @@
 
 * [Walletx](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12)
 
+* [Fantastical](https://itunes.apple.com/us/app/fantastical/id435003921?mt=12)
+
 * [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/)
 
 ## Photography
