@@ -1,1 +1,1 @@
-[Mac OS Apps](https://github.com/sapegin/dotfiles/wiki/Mac-OS-Apps)
+[OS X Apps](https://github.com/sapegin/dotfiles/wiki/OS-X-Apps)
