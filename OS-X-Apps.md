@@ -42,11 +42,15 @@
 
 * [Walletx](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12)
 
-* [Fantastical](https://itunes.apple.com/us/app/fantastical/id435003921?mt=12)
+* [Fantastical](https://itunes.apple.com/ru/app/fantastical/id435003921?mt=12)
+
+* [Wunderlist](https://itunes.apple.com/ru/app/wunderlist/id410628904?mt=12)
 
 * [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/)
 
-## Photography
+## Graphics and Photography
+
+* [Pixelmator](https://itunes.apple.com/ru/app/pixelmator/id407963104?mt=12)
 
 * [Xee](http://wakaba.c3.cx/s/apps/xee)
 
@@ -64,7 +68,7 @@
 
 * [Skype](http://www.skype.com/intl/en/get-skype/on-your-computer/macosx/downloading/)
 
-* [TweetBot](https://itunes.apple.com/us/app/tweetbot-for-twitter/id557168941?mt=12)
+* [TweetBot](https://itunes.apple.com/ru/app/tweetbot-for-twitter/id557168941?mt=12)
 
 ## Quick Look Plugins
 
