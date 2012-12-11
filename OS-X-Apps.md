@@ -78,8 +78,6 @@
 
 * [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) (use light variant in all code editors)
 
-* [Solarized](http://ethanschoonover.com/solarized) (use dark variant in terminal)
-
 ***
 
 **Maybe**: [Bartender](http://www.macbartender.com/), [Uberlayer](https://itunes.apple.com/ru/app/uberlayer/id510139938?mt=12), [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [Skip Tunes](https://itunes.apple.com/ru/app/skip-tunes/id499695659?mt=12), [Icon Slate](https://itunes.apple.com/ru/app/icon-slate/id439697913?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12)
