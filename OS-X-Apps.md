@@ -4,6 +4,7 @@
 
   * [Package Control](http://wbond.net/sublime_packages/package_control)
   * [Soda Theme](https://github.com/buymeasoda/soda-theme) (Light)
+  * [EditorConfig](https://github.com/sindresorhus/editorconfig-sublime)
   * [Emmet](https://github.com/sergeche/emmet-sublime) (ex-Zen Coding)
   * [Hayaku Bundle](https://github.com/hayaku/hayaku)
   * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
