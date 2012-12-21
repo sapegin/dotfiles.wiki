@@ -25,6 +25,8 @@
 
 * [Dash](https://itunes.apple.com/ru/app/dash-docs-snippets/id458034879?mt=12)
 
+* [Patterns — The Regex App](https://itunes.apple.com/ru/app/patterns-the-regex-app/id429449079?mt=12)
+
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms)
 
 ## Productivity
