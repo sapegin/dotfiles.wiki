@@ -35,7 +35,7 @@
 
 * [Cloud](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12)
 
-* [Spectacle](https://itunes.apple.com/ru/app/spectacle/id487069743?mt=12)
+* [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12)
 
 * [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12)
 
@@ -58,6 +58,8 @@
 * [Pixelmator](https://itunes.apple.com/ru/app/pixelmator/id407963104?mt=12)
 
 * [Xee](http://wakaba.c3.cx/s/apps/xee)
+
+* [Icon Slate](https://itunes.apple.com/ru/app/icon-slate/id439697913?mt=12)
 
 ## Network
 
@@ -85,4 +87,4 @@
 
 ***
 
-**Maybe**: [Bartender](http://www.macbartender.com/), [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [Simplify](https://itunes.apple.com/ru/app/simplify-for-spotify-rdio/id448003584?mt=12) / [Skip Tunes](https://itunes.apple.com/ru/app/skip-tunes/id499695659?mt=12), [Icon Slate](https://itunes.apple.com/ru/app/icon-slate/id439697913?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12)
+**Maybe**: [Bartender](http://www.macbartender.com/), [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [Simplify](https://itunes.apple.com/ru/app/simplify-for-spotify-rdio/id448003584?mt=12) / [Skip Tunes](https://itunes.apple.com/ru/app/skip-tunes/id499695659?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12), [TotalFinder](http://totalfinder.binaryage.com/), [The Archive Browser](https://itunes.apple.com/ru/app/the-archive-browser/id510232205?l=en&mt=12)
