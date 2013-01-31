@@ -51,6 +51,8 @@
 
 * [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12)
 
+* [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12)
+
 * [The Archive Browser](https://itunes.apple.com/ru/app/the-archive-browser/id510232205?l=en&mt=12)
 
 * [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/)
