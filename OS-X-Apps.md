@@ -11,7 +11,7 @@
   * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value)
   * [Stylus](https://github.com/billymoon/Stylus)
 
-* [PHPStorm](https://www.jetbrains.com/phpstorm/download/)
+* [PHPStorm](https://www.jetbrains.com/phpstorm/download/) / [PyCharm](http://www.jetbrains.com/pycharm/)
 
 * [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12)
 
