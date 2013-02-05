@@ -57,6 +57,8 @@
 
 * [The Archive Browser](https://itunes.apple.com/ru/app/the-archive-browser/id510232205?l=en&mt=12)
 
+* [Skip Tunes](https://itunes.apple.com/ru/app/skip-tunes/id499695659?mt=12)
+
 * [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/)
 
 ## Graphics and Photography
@@ -93,4 +95,4 @@
 
 ***
 
-**Maybe**: [Bartender](http://www.macbartender.com/), [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [Simplify](https://itunes.apple.com/ru/app/simplify-for-spotify-rdio/id448003584?mt=12) / [Skip Tunes](https://itunes.apple.com/ru/app/skip-tunes/id499695659?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12), [SelfControl](http://selfcontrolapp.com/), [ForkLift](http://www.binarynights.com/)
+**Maybe**: [Bartender](http://www.macbartender.com/), [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12), [SelfControl](http://selfcontrolapp.com/), [ForkLift](http://www.binarynights.com/)
