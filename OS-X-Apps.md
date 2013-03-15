@@ -27,7 +27,9 @@
 
 * [Patterns — The Regex App](https://itunes.apple.com/ru/app/patterns-the-regex-app/id429449079?mt=12)
 
-* [XtraFinder](http://www.trankynam.com/xtrafinder/)
+* [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12)
+
+* [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12)
 
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms)
 
@@ -57,6 +59,8 @@
 
 * [SelfControl](http://selfcontrolapp.com/)
 
+* [XtraFinder](http://www.trankynam.com/xtrafinder/)
+
 * [The Archive Browser](https://itunes.apple.com/ru/app/the-archive-browser/id510232205?l=en&mt=12)
 
 * [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/)
@@ -81,7 +85,7 @@
 
 * [Opera](http://www.opera.com/download/)
 
-* [Cyberduck](http://cyberduck.ch/)
+* [ForkLift](https://itunes.apple.com/ru/app/forklift-file-manager-ftp/id412448059?l=en&mt=12)
 
 * [Adium](http://adium.im/)
 
@@ -99,4 +103,4 @@
 
 ***
 
-**Maybe**: [Bartender](http://www.macbartender.com/), [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12), [ForkLift](http://www.binarynights.com/)
+**Maybe**: [Bartender](http://www.macbartender.com/), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12)
