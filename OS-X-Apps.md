@@ -17,7 +17,7 @@
 
 * [GitHub](http://mac.github.com/)
 
-* [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12)
+* [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12)
 
 * [iA Writer](https://itunes.apple.com/ru/app/ia-writer/id439623248?mt=12)
 
@@ -52,8 +52,6 @@
 * [Fantastical](https://itunes.apple.com/ru/app/fantastical/id435003921?mt=12)
 
 * [Uberlayer](https://itunes.apple.com/ru/app/uberlayer/id510139938?mt=12)
-
-* [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12)
 
 * [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12)
 
@@ -103,4 +101,6 @@
 
 ***
 
-**Maybe**: [Bartender](http://www.macbartender.com/), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12)
+**Maybe**: [Bartender](http://www.macbartender.com/), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Rulers](https://itunes.apple.com/ru/app/rulers/id415310758?l=en&mt=12)
+
+**Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12)
