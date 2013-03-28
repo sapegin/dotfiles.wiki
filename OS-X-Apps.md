@@ -15,8 +15,6 @@
 
 * [GitHub](http://mac.github.com/)
 
-* [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12)
-
 * [iA Writer](https://itunes.apple.com/ru/app/ia-writer/id439623248?mt=12)
 
 * [Marked](https://itunes.apple.com/ru/app/marked/id448925439?mt=12)
@@ -25,9 +23,15 @@
 
 * [Patterns — The Regex App](https://itunes.apple.com/ru/app/patterns-the-regex-app/id429449079?mt=12)
 
+* [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12)
+
 * [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12)
 
+* [Rulers](https://itunes.apple.com/ru/app/rulers/id415310758?l=en&mt=12)
+
 * [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12)
+
+* [Sequel Pro](http://www.sequelpro.com/)
 
 * [Parallels Desktop](http://www.parallels.com/products/desktop/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools)
 
@@ -99,6 +103,6 @@
 
 ***
 
-**Maybe**: [Bartender](http://www.macbartender.com/), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [Rulers](https://itunes.apple.com/ru/app/rulers/id415310758?l=en&mt=12)
+**Maybe**: [Bartender](http://www.macbartender.com/), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12)
 
 **Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms)
