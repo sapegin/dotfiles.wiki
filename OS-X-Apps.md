@@ -10,6 +10,11 @@
   * [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter)
   * [Inc-Dec-Value](https://github.com/rmaksim/Sublime-Text-2-Inc-Dec-Value)
   * [Stylus](https://github.com/billymoon/Stylus)
+  * [MarkdownEditing](https://github.com/ttscoff/MarkdownEditing)
+  * [GitGutter](https://github.com/jisaacks/GitGutter)
+  * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
+  * [CoffeeScript](https://github.com/Xavura/CoffeeScript-Sublime-Plugin)
+  * [AdvancedNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
 
 * [PHPStorm](https://www.jetbrains.com/phpstorm/download/) / [PyCharm](http://www.jetbrains.com/pycharm/)
 
