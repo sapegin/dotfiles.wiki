@@ -38,6 +38,8 @@
 
 * [Sequel Pro](http://www.sequelpro.com/)
 
+* [SQLite Professional](https://itunes.apple.com/ru/app/sqlite-professional/id586001240?mt=12)
+
 * [Parallels Desktop](http://www.parallels.com/products/desktop/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools)
 
 ## Productivity
@@ -50,11 +52,13 @@
 
 * [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12)
 
+* [Clarify](https://itunes.apple.com/ru/app/clarify/id455888980?mt=12)
+
 * [Dropbox](https://www.dropbox.com/install)
 
 * [Evernote](https://itunes.apple.com/ru/app/evernote/id406056744?mt=12)
 
-* [Walletx](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12)
+* [1Password](https://itunes.apple.com/ru/app/1password-password-manager/id443987910?mt=12)
 
 * [Fantastical](https://itunes.apple.com/ru/app/fantastical/id435003921?mt=12)
 
@@ -106,10 +110,12 @@
 
 * [Radium](https://itunes.apple.com/ru/app/id597611879?mt=12)
 
+* [CleanMyMac](http://macpaw.com/cleanmymac)
+
 * [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) (use light variant in all code editors)
 
 ***
 
-**Maybe**: [Bartender](http://www.macbartender.com/), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [SQLite Professional](https://itunes.apple.com/us/app/sqlite-professional/id586001240?ls=1&mt=12)
+**Maybe**: [Bartender](http://www.macbartender.com/), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [BugHub](https://itunes.apple.com/ru/app/bughub/id505065500?mt=12)
 
-**Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms)
+**Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12)
