@@ -94,6 +94,8 @@
 
 * [Opera](http://www.opera.com/download/)
 
+* [Airmail](https://itunes.apple.com/ru/app/id573171375?mt=12)
+
 * [ForkLift](https://itunes.apple.com/ru/app/forklift-file-manager-ftp/id412448059?l=en&mt=12)
 
 * [Adium](http://adium.im/)
