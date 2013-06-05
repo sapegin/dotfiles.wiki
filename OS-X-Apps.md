@@ -102,6 +102,8 @@
 
 * [Skype](http://www.skype.com/intl/en/get-skype/on-your-computer/macosx/downloading/)
 
+* [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12)
+
 * [TweetBot](https://itunes.apple.com/ru/app/tweetbot-for-twitter/id557168941?mt=12)
 
 ## Quick Look Plugins
