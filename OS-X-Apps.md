@@ -58,6 +58,8 @@
 
 * [Evernote](https://itunes.apple.com/ru/app/evernote/id406056744?mt=12)
 
+* [Things](https://itunes.apple.com/ru/app/things/id407951449?mt=12)
+
 * [1Password](https://itunes.apple.com/ru/app/1password-password-manager/id443987910?mt=12)
 
 * [Fantastical](https://itunes.apple.com/ru/app/fantastical/id435003921?mt=12)
@@ -114,7 +116,11 @@
 
 * [Radium](https://itunes.apple.com/ru/app/id597611879?mt=12)
 
+* [VOX](https://itunes.apple.com/ru/app/vox/id461369673?mt=12)
+
 * [CleanMyMac](http://macpaw.com/cleanmymac)
+
+* [DaisyDisk](http://www.daisydiskapp.com/)
 
 * [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) (use light variant in all code editors)
 
