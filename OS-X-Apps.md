@@ -126,6 +126,6 @@
 
 ***
 
-**Maybe**: [Bartender](http://www.macbartender.com/), [LiveReload](https://itunes.apple.com/ru/app/id482898991?mt=12), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [BugHub](https://itunes.apple.com/ru/app/bughub/id505065500?mt=12), [DaisyDisk](http://www.daisydiskapp.com/)
+**Maybe**: [Bartender](http://www.macbartender.com/), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [BugHub](https://itunes.apple.com/ru/app/bughub/id505065500?mt=12)
 
 **Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12), [Xee](http://wakaba.c3.cx/s/apps/xee)
