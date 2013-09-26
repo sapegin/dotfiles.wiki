@@ -42,7 +42,7 @@
 
 ## Productivity
 
-* [Alfred](https://itunes.apple.com/ru/app/alfred/id405843582?mt=12)
+* [Alfred](https://itunes.apple.com/ru/app/alfred/id405843582?mt=12) + Powerpack
 
 * [Cloud](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12)
 
