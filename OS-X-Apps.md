@@ -16,7 +16,7 @@
   * [CoffeeScript](https://github.com/Xavura/CoffeeScript-Sublime-Plugin)
   * [AdvancedNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
 
-* [PHPStorm](https://www.jetbrains.com/phpstorm/download/) / [PyCharm](http://www.jetbrains.com/pycharm/)
+* [PHPStorm](https://www.jetbrains.com/phpstorm/download/)
 
 * [GitHub](http://mac.github.com/)
 
@@ -46,7 +46,7 @@
 
 * [Cloud](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12)
 
-* [BetterTouchTool](http://blog.boastr.net/)
+* [Slate](https://github.com/jigish/slate)
 
 * [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12)
 
@@ -82,6 +82,8 @@
 
 * [Pixelmator](https://itunes.apple.com/ru/app/pixelmator/id407963104?mt=12)
 
+* [Sketch](https://itunes.apple.com/ru/app/sketch/id402476602?mt=12)
+
 * [LilyView](http://lilyviewapp.com/)
 
 * [Icon Slate](https://itunes.apple.com/ru/app/icon-slate/id439697913?mt=12)
@@ -98,13 +100,11 @@
 
 * [ForkLift](https://itunes.apple.com/ru/app/forklift-file-manager-ftp/id412448059?l=en&mt=12)
 
-* [Adium](http://adium.im/)
-
 * [Skype](http://www.skype.com/intl/en/get-skype/on-your-computer/macosx/downloading/)
 
 * [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12)
 
-* [TweetBot](https://itunes.apple.com/ru/app/tweetbot-for-twitter/id557168941?mt=12)
+* [Tweetbot](https://itunes.apple.com/ru/app/tweetbot-for-twitter/id557168941?mt=12)
 
 ## Quick Look Plugins
 
@@ -126,4 +126,4 @@
 
 **Maybe**: [Bartender](http://www.macbartender.com/), [HTTP Client](http://ditchnet.org/httpclient/), [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12), [BugHub](https://itunes.apple.com/ru/app/bughub/id505065500?mt=12)
 
-**Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12), [Xee](http://wakaba.c3.cx/s/apps/xee), [Marked](https://itunes.apple.com/ru/app/marked/id448925439?mt=12)
+**Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12), [Xee](http://wakaba.c3.cx/s/apps/xee), [Marked](https://itunes.apple.com/ru/app/marked/id448925439?mt=12), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/)
