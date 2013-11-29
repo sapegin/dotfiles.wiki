@@ -20,6 +20,8 @@
 
 * [GitHub](http://mac.github.com/)
 
+* [Kaleidoscope](https://itunes.apple.com/ru/app/kaleidoscope/id587512244?l=en&mt=12)
+
 * [iA Writer](https://itunes.apple.com/ru/app/ia-writer/id439623248?mt=12)
 
 * [Dash](https://itunes.apple.com/ru/app/dash-docs-snippets/id458034879?mt=12)
