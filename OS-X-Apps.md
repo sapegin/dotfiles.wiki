@@ -22,10 +22,6 @@
 
 * [Kaleidoscope](https://itunes.apple.com/ru/app/kaleidoscope/id587512244?l=en&mt=12)
 
-* [Writer Pro](https://itunes.apple.com/ru/app/ia-writer/id775737590?mt=12)
-
-* [Marked 2](http://marked2app.com/)
-
 * [Dash](https://itunes.apple.com/ru/app/dash-docs-snippets/id458034879?mt=12)
 
 * [Patterns — The Regex App](https://itunes.apple.com/ru/app/patterns-the-regex-app/id429449079?mt=12)
@@ -36,6 +32,8 @@
 
 * [Rulers](https://itunes.apple.com/ru/app/rulers/id415310758?l=en&mt=12)
 
+* [Uberlayer](https://itunes.apple.com/ru/app/uberlayer/id510139938?mt=12)
+
 * [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12)
 
 * [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12)
@@ -45,6 +43,12 @@
 * [SQLite Professional](https://itunes.apple.com/ru/app/sqlite-professional/id586001240?mt=12)
 
 * [Parallels Desktop](http://www.parallels.com/products/desktop/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools)
+
+## Writing
+
+* [Writer Pro](https://itunes.apple.com/ru/app/ia-writer/id775737590?mt=12)
+
+* [Marked 2](http://marked2app.com/)
 
 ## Productivity
 
@@ -67,8 +71,6 @@
 * [1Password](https://itunes.apple.com/ru/app/1password-password-manager/id443987910?mt=12)
 
 * [Fantastical](https://itunes.apple.com/ru/app/fantastical/id435003921?mt=12)
-
-* [Uberlayer](https://itunes.apple.com/ru/app/uberlayer/id510139938?mt=12)
 
 * [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12)
 
