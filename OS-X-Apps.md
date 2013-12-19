@@ -1,6 +1,6 @@
 ## Development
 
-* [Sublime Text 2](http://www.sublimetext.com/2)
+* [Sublime Text 3](http://www.sublimetext.com/3)
 
   * [Package Control](http://wbond.net/sublime_packages/package_control)
   * [Soda Theme](https://github.com/buymeasoda/soda-theme) (Light)
@@ -13,7 +13,7 @@
   * [MarkdownEditing](https://github.com/ttscoff/MarkdownEditing)
   * [GitGutter](https://github.com/jisaacks/GitGutter)
   * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
-  * [CoffeeScript](https://github.com/Xavura/CoffeeScript-Sublime-Plugin)
+  * [Better CoffeeScript](https://github.com/aponxi/sublime-better-coffeescript)
   * [AdvancedNewFile](https://github.com/skuroda/Sublime-AdvancedNewFile)
 
 * [PHPStorm](https://www.jetbrains.com/phpstorm/download/)
