@@ -22,7 +22,7 @@
 
 * [Kaleidoscope](https://itunes.apple.com/ru/app/kaleidoscope/id587512244?l=en&mt=12)
 
-* [iA Writer](https://itunes.apple.com/ru/app/ia-writer/id439623248?mt=12)
+* [Writer Pro](https://itunes.apple.com/ru/app/ia-writer/id775737590?mt=12)
 
 * [Marked 2](http://marked2app.com/)
 
