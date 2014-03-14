@@ -66,6 +66,8 @@
 
 * [Evernote](https://itunes.apple.com/ru/app/evernote/id406056744?mt=12)
 
+* [Day One](https://itunes.apple.com/ru/app/day-one/id422304217?mt=12)
+
 * [Things](https://itunes.apple.com/ru/app/things/id407951449?mt=12)
 
 * [1Password](https://itunes.apple.com/ru/app/1password-password-manager/id443987910?mt=12)
@@ -127,6 +129,8 @@
 * [CleanMyMac](http://macpaw.com/cleanmymac)
 
 * [DaisyDisk](http://www.daisydiskapp.com/)
+
+* [Toucan Search](https://itunes.apple.com/ru/app/toucan-search/id427105394?mt=12)
 
 * [Gemini](https://itunes.apple.com/ru/app/gemini-the-duplicate-finder/id463541543?mt=12)
 
