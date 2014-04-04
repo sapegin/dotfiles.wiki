@@ -36,6 +36,10 @@
 
 * [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12)
 
+* [PNG Hat](http://pnghat.madebysource.com/)
+
+* [CSS Hat](https://csshat.com/)
+
 * [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12)
 
 * [Sequel Pro](http://www.sequelpro.com/)
@@ -98,6 +102,10 @@
 
 * [Icon Slate](https://itunes.apple.com/ru/app/icon-slate/id439697913?mt=12)
 
+* [ImageOptim](http://imageoptim.com/)
+
+* [ImageAlpha](http://pngmini.com/)
+
 ## Network
 
 * [Chrome](https://www.google.com/intl/en/chrome/browser/)
@@ -138,6 +146,6 @@
 
 ***
 
-**Maybe**: [Bartender](http://www.macbartender.com/), [HTTP Client](http://ditchnet.org/httpclient/), [BugHub](https://itunes.apple.com/ru/app/bughub/id505065500?mt=12), [PNG Hat](http://pnghat.madebysource.com/)
+**Maybe**: [Bartender](http://www.macbartender.com/), [HTTP Client](http://ditchnet.org/httpclient/), [BugHub](https://itunes.apple.com/ru/app/bughub/id505065500?mt=12)
 
 **Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12), [Xee](http://wakaba.c3.cx/s/apps/xee), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/)
