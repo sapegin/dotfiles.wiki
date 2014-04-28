@@ -94,6 +94,8 @@
 
 * Adobe Lightroom
 
+  * [Replichrome](http://www.gettotallyrad.com/replichrome/)
+
 * [Pixelmator](https://itunes.apple.com/ru/app/pixelmator/id407963104?mt=12)
 
 * [Sketch](https://itunes.apple.com/ru/app/sketch/id402476602?mt=12)
