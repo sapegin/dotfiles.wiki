@@ -80,7 +80,9 @@
 
 * [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12)
 
-* [SelfControl](http://selfcontrolapp.com/)
+* [Focus](http://www.heyfocus.com/)
+
+* [Tadam](https://itunes.apple.com/ru/app/tadam/id531349534?mt=12)
 
 * [XtraFinder](http://www.trankynam.com/xtrafinder/)
 
@@ -122,7 +124,7 @@
 
 * [Skype](http://www.skype.com/intl/en/get-skype/on-your-computer/macosx/downloading/)
 
-* [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12)
+* [Reeder 2](https://itunes.apple.com/ru/app/reeder-2/id880001334?mt=12)
 
 * [Tweetbot](https://itunes.apple.com/ru/app/tweetbot-for-twitter/id557168941?mt=12)
 
@@ -144,10 +146,12 @@
 
 * [Gemini](https://itunes.apple.com/ru/app/gemini-the-duplicate-finder/id463541543?mt=12)
 
+* [Soulver](https://itunes.apple.com/ru/app/soulver/id413965349?mt=12)
+
 * [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) (use light variant in all code editors)
 
 ***
 
 **Maybe**: [Bartender](http://www.macbartender.com/), [HTTP Client](http://ditchnet.org/httpclient/), [BugHub](https://itunes.apple.com/ru/app/bughub/id505065500?mt=12)
 
-**Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12), [Xee](http://wakaba.c3.cx/s/apps/xee), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/)
+**Obsolette**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12), [Xee](http://wakaba.c3.cx/s/apps/xee), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/), [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12), [SelfControl](http://selfcontrolapp.com/)
