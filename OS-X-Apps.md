@@ -68,7 +68,7 @@
 
 * [Dropbox](https://www.dropbox.com/install)
 
-* [Evernote](https://itunes.apple.com/ru/app/evernote/id406056744?mt=12)
+* [Write](https://itunes.apple.com/app/write-beautiful-markdown-note/id848311469?mt=12)
 
 * [Day One](https://itunes.apple.com/ru/app/day-one/id422304217?mt=12)
 
@@ -118,7 +118,7 @@
 
 * [Opera](http://www.opera.com/download/)
 
-* [Airmail](https://itunes.apple.com/ru/app/id573171375?mt=12)
+* [Airmail 2](https://itunes.apple.com/app/airmail-2.0/id918858936?mt=12)
 
 * [ForkLift](https://itunes.apple.com/ru/app/forklift-file-manager-ftp/id412448059?l=en&mt=12)
 
