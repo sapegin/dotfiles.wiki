@@ -148,6 +148,8 @@
 
 * [Soulver](https://itunes.apple.com/ru/app/soulver/id413965349?mt=12)
 
+* [GoodSync](http://www.goodsync.com/)
+
 * [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) (use light variant in all code editors)
 
 ***
