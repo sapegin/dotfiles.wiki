@@ -42,6 +42,10 @@
 
 * [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12)
 
+* [Charles](http://www.charlesproxy.com/)
+
+* [Choosy](http://www.choosyosx.com/)
+
 * [Sequel Pro](http://www.sequelpro.com/)
 
 * [SQLite Professional](https://itunes.apple.com/ru/app/sqlite-professional/id586001240?mt=12)
