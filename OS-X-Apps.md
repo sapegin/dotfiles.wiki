@@ -48,13 +48,13 @@
 
 * [Sequel Pro](http://www.sequelpro.com/)
 
-* [SQLite Professional](https://itunes.apple.com/ru/app/sqlite-professional/id586001240?mt=12&at=11lSmP)
+* [SQLPro for SQLite](https://itunes.apple.com/ru/app/sqlite-professional/id586001240?mt=12&at=11lSmP)
 
 * [Parallels Desktop](http://www.parallels.com/products/desktop/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools)
 
 ## Writing
 
-* [Writer Pro](https://itunes.apple.com/ru/app/ia-writer/id775737590?mt=12&at=11lSmP)
+* [iA Writer Pro](https://itunes.apple.com/ru/app/ia-writer/id775737590?mt=12&at=11lSmP)
 
 * [Marked 2](http://marked2app.com/)
 
@@ -62,17 +62,11 @@
 
 * [Alfred](https://itunes.apple.com/ru/app/alfred/id405843582?mt=12&at=11lSmP) + Powerpack
 
-* [Cloud](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12&at=11lSmP)
+* [CloudApp](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12&at=11lSmP)
 
 * [Slate](https://github.com/jigish/slate)
 
-* [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12&at=11lSmP)
-
-* [Clarify](https://itunes.apple.com/ru/app/clarify/id455888980?mt=12&at=11lSmP)
-
 * [Dropbox](https://www.dropbox.com/install)
-
-* [Write](https://itunes.apple.com/app/write-beautiful-markdown-note/id848311469?mt=12&at=11lSmP)
 
 * [Day One](https://itunes.apple.com/ru/app/day-one/id422304217?mt=12&at=11lSmP)
 
@@ -82,11 +76,13 @@
 
 * [Fantastical](https://itunes.apple.com/ru/app/fantastical/id435003921?mt=12&at=11lSmP)
 
+* [Alternote](http://alternoteapp.com/)
+
 * [Bartender](http://www.macbartender.com/)
 
-* [Focus](http://www.heyfocus.com/)
-
 * [Tadam](https://itunes.apple.com/ru/app/tadam/id531349534?mt=12&at=11lSmP)
+
+* [f.lux](https://justgetflux.com/)
 
 * [XtraFinder](http://www.trankynam.com/xtrafinder/)
 
@@ -141,6 +137,8 @@
 * [Radium](https://itunes.apple.com/ru/app/id597611879?mt=12&at=11lSmP)
 
 * [VOX](https://itunes.apple.com/ru/app/vox/id461369673?mt=12&at=11lSmP)
+
+* [BeardedSpice](http://beardedspice.com/)
 
 * [CleanMyMac](http://macpaw.com/cleanmymac)
 
