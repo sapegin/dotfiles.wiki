@@ -26,7 +26,7 @@
 
 * [Patterns — The Regex App](https://itunes.apple.com/ru/app/patterns-the-regex-app/id429449079?mt=12&at=11lSmP)
 
-* [Color Snapper](https://itunes.apple.com/ru/app/colorsnapper/id418176775?mt=12&at=11lSmP)
+* [ColorSnapper 2](https://itunes.apple.com/ru/app/colorsnapper/id969418666?mt=12&at=11lSmP)
 
 * [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12&at=11lSmP)
 
@@ -74,7 +74,7 @@
 
 * [1Password](https://itunes.apple.com/ru/app/1password-password-manager/id443987910?mt=12&at=11lSmP)
 
-* [Fantastical](https://itunes.apple.com/ru/app/fantastical/id435003921?mt=12&at=11lSmP)
+* [Fantastical 2](https://itunes.apple.com/ru/app/id975937182?mt=12&at=11lSmP)
 
 * [Alternote](http://alternoteapp.com/)
 
