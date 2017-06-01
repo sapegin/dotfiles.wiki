@@ -2,7 +2,7 @@
 
 * [WebStorm](https://www.jetbrains.com/webstorm/)
 
-* [Sublime Text 3](http://www.sublimetext.com/3), as a text editor
+* [Visual Studio Code](https://code.visualstudio.com/) + [plugins](https://github.com/sapegin/dotfiles/tree/master/vscode), as a text editor
 
 * [GitHub Desktop](https://desktop.github.com/)
 
@@ -14,23 +14,11 @@
 
 * [ColorSnapper 2](https://itunes.apple.com/ru/app/colorsnapper/id969418666?mt=12&at=11lSmP)
 
-* [Gradient](https://itunes.apple.com/ru/app/gradient/id481981128?mt=12&at=11lSmP)
-
 * [Rulers](https://itunes.apple.com/ru/app/rulers/id415310758?l=en&mt=12&at=11lSmP)
-
-* [Uberlayer](https://itunes.apple.com/ru/app/uberlayer/id510139938?mt=12&at=11lSmP)
-
-* [Characters](https://itunes.apple.com/ru/app/characters/id536511979?mt=12&at=11lSmP)
-
-* [PNG Hat](http://pnghat.madebysource.com/)
-
-* [CSS Hat](https://csshat.com/)
 
 * [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12&at=11lSmP)
 
 * [Charles](http://www.charlesproxy.com/)
-
-* [Choosy](http://www.choosyosx.com/)
 
 * [Sequel Pro](http://www.sequelpro.com/)
 
@@ -38,13 +26,15 @@
 
 * [Parallels Desktop](http://www.parallels.com/products/desktop/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools)
 
-* [Tomorrow Theme](https://github.com/chriskempson/tomorrow-theme) (use light variant in all code editors)
+* [Squirrelsong Theme](https://github.com/sapegin/squirrelsong) (use light variant in all code editors and dark in terminal)
 
 ## Writing
 
 * [iA Writer](https://itunes.apple.com/ru/app/ia-writer/id775737590?mt=12&at=11lSmP)
 
 * [Marked 2](http://marked2app.com/)
+
+* [Hemingboard](http://www.hemingboard.com/)
 
 ## Productivity
 
@@ -58,13 +48,11 @@
 
 * [Day One](http://dayoneapp.com/)
 
-* [Things](https://itunes.apple.com/ru/app/things/id407951449?mt=12&at=11lSmP)
+* [Bear](http://www.bear-writer.com/)
 
 * [1Password](https://itunes.apple.com/ru/app/1password-password-manager/id443987910?mt=12&at=11lSmP)
 
 * [Fantastical 2](https://itunes.apple.com/ru/app/id975937182?mt=12&at=11lSmP)
-
-* [Alternote](http://alternoteapp.com/)
 
 * [Bartender](http://www.macbartender.com/)
 
@@ -90,7 +78,7 @@
 
 * [Icon Slate](https://itunes.apple.com/ru/app/icon-slate/id439697913?mt=12&at=11lSmP)
 
-* [ImageOptim](http://imageoptim.com/)
+* [Optimage](https://getoptimage.com/)
 
 * [ImageAlpha](http://pngmini.com/)
 
@@ -108,7 +96,7 @@
 
 * [Skype](http://www.skype.com/intl/en/get-skype/on-your-computer/macosx/downloading/)
 
-* [Messenger](https://github.com/rsms/fb-mac-messenger)
+* [Caprine](https://github.com/sindresorhus/caprine)
 
 * [Reeder 2](https://itunes.apple.com/ru/app/reeder-2/id880001334?mt=12&at=11lSmP)
 
@@ -130,8 +118,6 @@
 
 * [DaisyDisk](http://www.daisydiskapp.com/)
 
-* [Toucan Search](https://itunes.apple.com/ru/app/toucan-search/id427105394?mt=12&at=11lSmP)
-
 * [Gemini](https://itunes.apple.com/ru/app/gemini-the-duplicate-finder/id463541543?mt=12&at=11lSmP)
 
 * [Soulver](https://itunes.apple.com/ru/app/soulver/id413965349?mt=12&at=11lSmP)
@@ -140,4 +126,4 @@
 
 ***
 
-**Obsolete**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12&at=11lSmP), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12&at=11lSmP), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12&at=11lSmP), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12&at=11lSmP), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12&at=11lSmP), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12&at=11lSmP), [Xee](http://wakaba.c3.cx/s/apps/xee), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/), [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12&at=11lSmP), [SelfControl](http://selfcontrolapp.com/), [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12&at=11lSmP), [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12&at=11lSmP), [Clarify](https://itunes.apple.com/ru/app/clarify/id455888980?mt=12&at=11lSmP), [Write](https://itunes.apple.com/app/write-beautiful-markdown-note/id848311469?mt=12&at=11lSmP), [Focus](http://www.heyfocus.com/), [XtraFinder](http://www.trankynam.com/xtrafinder/), [LilyView](http://lilyviewapp.com/), [BeardedSpice](http://beardedspice.com/)
+**Obsolete**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12&at=11lSmP), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12&at=11lSmP), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12&at=11lSmP), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12&at=11lSmP), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12&at=11lSmP), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12&at=11lSmP), [Xee](http://wakaba.c3.cx/s/apps/xee), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/), [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12&at=11lSmP), [SelfControl](http://selfcontrolapp.com/), [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12&at=11lSmP), [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12&at=11lSmP), [Clarify](https://itunes.apple.com/ru/app/clarify/id455888980?mt=12&at=11lSmP), [Write](https://itunes.apple.com/app/write-beautiful-markdown-note/id848311469?mt=12&at=11lSmP), [Focus](http://www.heyfocus.com/), [XtraFinder](http://www.trankynam.com/xtrafinder/), [LilyView](http://lilyviewapp.com/), [BeardedSpice](http://beardedspice.com/), Gradient, Uberlayer, Characters, PNG Hat, CSS Hat, Choosy, Toucan Search, Sublime Text, Things, Alternote, ImageOptim
