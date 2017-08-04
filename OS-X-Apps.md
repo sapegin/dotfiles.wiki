@@ -18,6 +18,8 @@
 
 * [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12&at=11lSmP)
 
+* [Cocoa Rest Client](http://mmattozzi.github.io/cocoa-rest-client/)
+
 * [Charles](http://www.charlesproxy.com/)
 
 * [Sequel Pro](http://www.sequelpro.com/)
