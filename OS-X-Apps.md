@@ -16,17 +16,11 @@
 
 * [Rulers](https://itunes.apple.com/ru/app/rulers/id415310758?l=en&mt=12&at=11lSmP)
 
-* [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12&at=11lSmP)
-
 * [Cocoa Rest Client](http://mmattozzi.github.io/cocoa-rest-client/)
 
 * [Charles](http://www.charlesproxy.com/)
 
-* [Sequel Pro](http://www.sequelpro.com/)
-
-* [SQLPro for SQLite](https://itunes.apple.com/ru/app/sqlite-professional/id586001240?mt=12&at=11lSmP)
-
-* [Parallels Desktop](http://www.parallels.com/products/desktop/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools)
+* [VirtualBox](https://www.virtualbox.org/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools)
 
 * [Squirrelsong Theme](https://github.com/sapegin/squirrelsong) (use light variant in all code editors and dark in terminal)
 
@@ -86,13 +80,13 @@
 
 ## Network
 
-* [Chrome](https://www.google.com/intl/en/chrome/browser/)
-
 * [Firefox](http://www.mozilla.org/en-US/firefox/new/)
+
+* [Chrome](https://www.google.com/intl/en/chrome/browser/)
 
 * [Opera](http://www.opera.com/download/)
 
-* [Airmail 2](https://itunes.apple.com/app/airmail-2.0/id918858936?mt=12&at=11lSmP)
+* [Airmail](https://itunes.apple.com/app/airmail-2.0/id918858936?mt=12&at=11lSmP)
 
 * [ForkLift](https://itunes.apple.com/ru/app/forklift-file-manager-ftp/id412448059?l=en&mt=12&at=11lSmP)
 
@@ -126,6 +120,13 @@
 
 * [GoodSync](http://www.goodsync.com/)
 
+* [Lungo](https://sindresorhus.com/lungo)
+
+* [Pliim](https://zehfernandes.github.io/pliim/)
+
+* [Kap](https://getkap.co/)
+
 ***
 
-**Obsolete**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12&at=11lSmP), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12&at=11lSmP), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12&at=11lSmP), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12&at=11lSmP), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12&at=11lSmP), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12&at=11lSmP), [Xee](http://wakaba.c3.cx/s/apps/xee), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/), [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12&at=11lSmP), [SelfControl](http://selfcontrolapp.com/), [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12&at=11lSmP), [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12&at=11lSmP), [Clarify](https://itunes.apple.com/ru/app/clarify/id455888980?mt=12&at=11lSmP), [Write](https://itunes.apple.com/app/write-beautiful-markdown-note/id848311469?mt=12&at=11lSmP), [Focus](http://www.heyfocus.com/), [XtraFinder](http://www.trankynam.com/xtrafinder/), [LilyView](http://lilyviewapp.com/), [BeardedSpice](http://beardedspice.com/), Gradient, Uberlayer, Characters, PNG Hat, CSS Hat, Choosy, Toucan Search, Sublime Text, Things, Alternote, ImageOptim
+**Obsolete**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12&at=11lSmP), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12&at=11lSmP), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12&at=11lSmP), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12&at=11lSmP), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12&at=11lSmP), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12&at=11lSmP), [Xee](http://wakaba.c3.cx/s/apps/xee), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/), [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12&at=11lSmP), [SelfControl](http://selfcontrolapp.com/), [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12&at=11lSmP), [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12&at=11lSmP), [Clarify](https://itunes.apple.com/ru/app/clarify/id455888980?mt=12&at=11lSmP), [Write](https://itunes.apple.com/app/write-beautiful-markdown-note/id848311469?mt=12&at=11lSmP), [Focus](http://www.heyfocus.com/), [XtraFinder](http://www.trankynam.com/xtrafinder/), [LilyView](http://lilyviewapp.com/), [BeardedSpice](http://beardedspice.com/), Gradient, Uberlayer, Characters, PNG Hat, CSS Hat, Choosy, Toucan Search, Sublime Text, Things, Alternote, ImageOptim, [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12&at=11lSmP), [Sequel Pro](http://www.sequelpro.com/), [SQLPro for SQLite](https://itunes.apple.com/ru/app/sqlite-professional/id586001240?mt=12&at=11lSmP), [Parallels Desktop](http://www.parallels.com/products/desktop/)
+
