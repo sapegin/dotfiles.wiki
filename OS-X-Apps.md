@@ -32,6 +32,8 @@
 
 * [Alfred](https://itunes.apple.com/ru/app/alfred/id405843582?mt=12&at=11lSmP) + Powerpack
 
+* [Things](https://culturedcode.com/things/)
+
 * [Monosnap](https://monosnap.com)
 
 * [Slate](https://github.com/jigish/slate)
