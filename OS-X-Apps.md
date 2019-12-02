@@ -8,7 +8,7 @@
 
 * [Kaleidoscope](https://itunes.apple.com/ru/app/kaleidoscope/id587512244?l=en&mt=12&at=11lSmP)
 
-* [Dash](https://itunes.apple.com/ru/app/dash-docs-snippets/id458034879?mt=12&at=11lSmP)
+* [Dash](https://kapeli.com/dash)
 
 * [ColorSnapper 2](https://itunes.apple.com/ru/app/colorsnapper/id969418666?mt=12&at=11lSmP)
 
