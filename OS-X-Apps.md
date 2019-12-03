@@ -88,7 +88,7 @@
 
 * [Spark](https://sparkmailapp.com/)
 
-* [ForkLift](https://itunes.apple.com/ru/app/forklift-file-manager-ftp/id412448059?l=en&mt=12&at=11lSmP)
+* [ForkLift](https://binarynights.com/)
 
 * [Caprine](https://github.com/sindresorhus/caprine)
 
