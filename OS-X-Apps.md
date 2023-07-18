@@ -10,6 +10,8 @@
 
 * [Dash](https://kapeli.com/dash)
 
+* [iTerm2](https://iterm2.com/)
+
 * [ColorSnapper 2](https://itunes.apple.com/ru/app/colorsnapper/id969418666?mt=12&at=11lSmP)
 
 * [Insomnia](https://insomnia.rest/)
