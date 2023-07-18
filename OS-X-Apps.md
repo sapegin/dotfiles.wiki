@@ -12,15 +12,11 @@
 
 * [ColorSnapper 2](https://itunes.apple.com/ru/app/colorsnapper/id969418666?mt=12&at=11lSmP)
 
-* [Rulers](https://itunes.apple.com/ru/app/rulers/id415310758?l=en&mt=12&at=11lSmP)
-
-* [Cocoa Rest Client](http://mmattozzi.github.io/cocoa-rest-client/)
+* [Insomnia](https://insomnia.rest/)
 
 * [Charles](http://www.charlesproxy.com/)
 
 * [Choosy](https://www.choosyosx.com/)
-
-* [VirtualBox](https://www.virtualbox.org/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools)
 
 * [Squirrelsong Theme](https://github.com/sapegin/squirrelsong) (use light variant in all code editors and dark in terminal)
 
@@ -32,9 +28,7 @@
 
 * [Alfred](https://itunes.apple.com/ru/app/alfred/id405843582?mt=12&at=11lSmP) + Powerpack
 
-* [Things](https://culturedcode.com/things/)
-
-* [Slate](https://github.com/jigish/slate)
+* [Rectangle](https://rectangleapp.com/)
 
 * [Dropbox](https://www.dropbox.com/install)
 
@@ -46,19 +40,15 @@
 
 * [1Password](https://itunes.apple.com/ru/app/1password-password-manager/id443987910?mt=12&at=11lSmP)
 
-* [Fantastical 2](https://itunes.apple.com/ru/app/id975937182?mt=12&at=11lSmP)
+* [Dato](https://sindresorhus.com/dato)
 
 * [Bartender](http://www.macbartender.com/)
 
 * [Quitter](https://marco.org/apps)
 
-* [Tadam](https://itunes.apple.com/ru/app/tadam/id531349534?mt=12&at=11lSmP)
-
 * [The Unarchiver](https://macpaw.com/the-unarchiver)
 
-* [FunctionFlip](http://kevingessner.com/software/functionflip/)
-
-* [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/)
+* [Fluor](https://github.com/Pyroh/Fluor)
 
 ## Graphics and Photography
 
@@ -121,4 +111,4 @@
 ***
 
 **Obsolete**: [Hues](https://itunes.apple.com/ru/app/hues/id411811718?mt=12&at=11lSmP), [CheatSheet](https://itunes.apple.com/ru/app/cheatsheet/id529456740?l=en&mt=12&at=11lSmP), [DTerm](https://itunes.apple.com/ru/app/dterm/id415520058?mt=12&at=11lSmP), [VirtualBox](https://www.virtualbox.org/wiki/Downloads) + [ievms](https://github.com/xdissent/ievms), [WalletX](https://itunes.apple.com/ru/app/walletx/id520430905?mt=12&at=11lSmP), [Reeder](https://itunes.apple.com/ru/app/reeder/id439845554?mt=12&at=11lSmP), [BetterSnapTool](https://itunes.apple.com/ru/app/bettersnaptool/id417375580?mt=12&at=11lSmP), [Xee](http://wakaba.c3.cx/s/apps/xee), [BetterTouchTool](http://blog.boastr.net/), [Adium](http://adium.im/), [ReadKit](https://itunes.apple.com/ru/app/readkit/id588726889?mt=12&at=11lSmP), [SelfControl](http://selfcontrolapp.com/), [Dropzone](https://itunes.apple.com/ru/app/dropzone/id464733615?l=en&mt=12&at=11lSmP), [Monosnap](https://itunes.apple.com/ru/app/monosnap/id540348655?mt=12&at=11lSmP), [Clarify](https://itunes.apple.com/ru/app/clarify/id455888980?mt=12&at=11lSmP), [Write](https://itunes.apple.com/app/write-beautiful-markdown-note/id848311469?mt=12&at=11lSmP), [Focus](http://www.heyfocus.com/), [XtraFinder](http://www.trankynam.com/xtrafinder/), [LilyView](http://lilyviewapp.com/), [BeardedSpice](http://beardedspice.com/), Gradient, Uberlayer, Characters, PNG Hat, CSS Hat, Toucan Search, Sublime Text, Things, Alternote, ImageOptim, [JSON Accelerator](https://itunes.apple.com/ru/app/json-accelerator/id511324989?l=en&mt=12&at=11lSmP), [Sequel Pro](http://www.sequelpro.com/), [SQLPro for SQLite](https://itunes.apple.com/ru/app/sqlite-professional/id586001240?mt=12&at=11lSmP), [Parallels Desktop](http://www.parallels.com/products/desktop/), [The Archive Browser](https://itunes.apple.com/ru/app/the-archive-browser/id510232205?l=en&mt=12&at=11lSmP), [Patterns](https://itunes.apple.com/ru/app/patterns-the-regex-app/id429449079?mt=12&at=11lSmP), [Marked 2](http://marked2app.com/), [Hemingboard](http://www.hemingboard.com/),
-[CloudApp](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12&at=11lSmP), [f.lux](https://justgetflux.com/), [Airmail](https://itunes.apple.com/app/airmail-2.0/id918858936?mt=12&at=11lSmP), [Radium](https://itunes.apple.com/ru/app/id597611879?mt=12&at=11lSmP), [Noizio](http://noiz.io/), [Soulver](https://itunes.apple.com/ru/app/soulver/id413965349?mt=12&at=11lSmP), [Focus](https://heyfocus.com/), [GoodSync](http://www.goodsync.com/), [Kap](https://getkap.co/), [Monosnap](https://monosnap.com), [VOX](https://itunes.apple.com/ru/app/vox/id461369673?mt=12&at=11lSmP)
+[CloudApp](https://itunes.apple.com/ru/app/cloud/id417602904?mt=12&at=11lSmP), [f.lux](https://justgetflux.com/), [Airmail](https://itunes.apple.com/app/airmail-2.0/id918858936?mt=12&at=11lSmP), [Radium](https://itunes.apple.com/ru/app/id597611879?mt=12&at=11lSmP), [Noizio](http://noiz.io/), [Soulver](https://itunes.apple.com/ru/app/soulver/id413965349?mt=12&at=11lSmP), [Focus](https://heyfocus.com/), [GoodSync](http://www.goodsync.com/), [Kap](https://getkap.co/), [Monosnap](https://monosnap.com), [VOX](https://itunes.apple.com/ru/app/vox/id461369673?mt=12&at=11lSmP), [Rulers](https://itunes.apple.com/ru/app/rulers/id415310758?l=en&mt=12&at=11lSmP), [Cocoa Rest Client](http://mmattozzi.github.io/cocoa-rest-client/), [VirtualBox](https://www.virtualbox.org/) + [modern.IE VMs](http://www.modern.ie/en-us/virtualization-tools), [Things](https://culturedcode.com/things/), [Slate](https://github.com/jigish/slate), [Fantastical](https://itunes.apple.com/ru/app/id975937182?mt=12&at=11lSmP), [Tadam](https://itunes.apple.com/ru/app/tadam/id531349534?mt=12&at=11lSmP), [Typography Keyboard Layout](http://ilyabirman.net/typography-layout/), [FunctionFlip](http://kevingessner.com/software/functionflip/)
