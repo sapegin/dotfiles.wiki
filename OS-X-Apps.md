@@ -54,6 +54,8 @@
 
 * [Fluor](https://github.com/Pyroh/Fluor)
 
+* [Nimble Commander](https://magnumbytes.com/)
+
 ## Graphics and Photography
 
 * Adobe Photoshop
@@ -75,8 +77,6 @@
 * [Edge](https://www.microsoft.com/en-us/edge)
 
 * [Mimestream](https://mimestream.com/)
-
-* [ForkLift](https://binarynights.com/)
 
 * [Reeder](https://www.reederapp.com/)
 
