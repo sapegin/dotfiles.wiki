@@ -4,6 +4,8 @@
 
 * [Visual Studio Code](https://code.visualstudio.com/) + [plugins](https://github.com/sapegin/dotfiles/tree/master/vscode), as a text editor
 
+* [CotEditor](https://coteditor.com/)
+
 * [GitHub Desktop](https://desktop.github.com/)
 
 * [Kaleidoscope](https://itunes.apple.com/ru/app/kaleidoscope/id587512244?l=en&mt=12&at=11lSmP)
@@ -51,8 +53,6 @@
 * [Quitter](https://marco.org/apps)
 
 * [The Unarchiver](https://macpaw.com/the-unarchiver)
-
-* [Fluor](https://github.com/Pyroh/Fluor)
 
 * [Nimble Commander](https://magnumbytes.com/)
 
