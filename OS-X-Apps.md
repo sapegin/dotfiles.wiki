@@ -56,6 +56,8 @@
 
 * [Nimble Commander](https://magnumbytes.com/)
 
+* [QuickGPT](https://sindresorhus.gumroad.com/l/quickgpt)
+
 ## Graphics and Photography
 
 * Adobe Photoshop
