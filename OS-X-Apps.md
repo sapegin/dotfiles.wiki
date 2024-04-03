@@ -24,7 +24,7 @@
 
 * [Contrast](https://usecontrast.com/)
 
-* [Squirrelsong Theme](https://github.com/sapegin/squirrelsong) (use light variant in all code editors and dark in terminal)
+* [Squirrelsong Theme](https://sapegin.me/squirrelsong/) (use light variant in all code editors and dark in terminal)
 
 ## Writing
 
