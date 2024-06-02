@@ -28,7 +28,7 @@
 
 * [Contrast](https://usecontrast.com/) 🌍
 
-* [Peek](https://www.bigzlabs.com/peek.html) 🍏
+* [Peek](https://apps.apple.com/us/app/peek-a-quick-look-extension/id1554235898?mt=12) 🍏
 
 * [Squirrelsong Theme](https://sapegin.me/squirrelsong/) 🌍
 
