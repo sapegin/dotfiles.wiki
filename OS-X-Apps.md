@@ -1,6 +1,6 @@
 🍏 Installed from Mac App Store
 🌍 Installed from developer site
-⬜️ Installed from Homebrew via [app.sh script](https://github.com/sapegin/dotfiles/blob/master/setup/apps.sh)
+⬜️ Installed from Homebrew via [setup.sh script](https://github.com/sapegin/dotfiles/blob/master/setup/setup.sh)
 
 ## Development
 
